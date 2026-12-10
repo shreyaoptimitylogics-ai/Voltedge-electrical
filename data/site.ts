@@ -146,21 +146,48 @@ export const site = {
        OUR WORK (Gallery.tsx)
        ========================================================= */
     gallerySection: {
-        eyebrow: "Our work",
-        title: "Recent jobs",
-        text: "A look at the kind of work we take on, from neat cable runs to full switchboard upgrades.",
-        note: "Illustrative images for this demo.",
-        cta: { title: "Have a similar job in mind?", text: "Tell us what you need and we’ll get back to you with a clear quote." },
+        eyebrow: "Our Recent Projects",
+        title: "Quality Work. Every Connection.",
+        text: "Explore our recent electrical projects, from modern switchboard upgrades and lighting installations to EV charger setups and complete electrical safety inspections.",
+        note: "Every project reflects our commitment to safe installations, neat workmanship and reliable results.",
+        cta: {
+            title: "Planning an Electrical Project?",
+            text: "Whether you need a small electrical repair or a complete installation, our team is ready to help. Get in touch for a clear, upfront quote."
+        },
     },
     images: {
         hero: "/images/male-electrician-uniform-working-switchboard-electricity.webp",
         gallery: [
-            ["/images/skilled-electrician.webp", "Switchboard upgrade with labelled circuits", "Old fuse board replaced with a modern switchboard, every circuit clearly labelled."],
-            ["/images/skilled-electrician.webp", "Recessed lighting installed in a living room", "Even, warm downlights fitted neatly into the ceiling with clean finishing."],
-            ["/images/skilled-electrician.webp", "Neat cable work in a utility room", "Cables routed and fixed tidily, so everything is easy to follow later."],
-            ["/images/skilled-electrician.webp", "New power points fitted in a kitchen", "Extra power points added where appliances are used every day."],
-            ["/images/skilled-electrician.webp", "EV charger mounted in a garage", "A wall-mounted home charger installed and wired in neatly."],
-            ["/images/skilled-electrician.webp", "Safety inspection of a distribution board", "A full check of the board, wiring and protection, with the findings explained clearly."],
+            [
+                "/images/switchboard-upgrade.jpg",
+                "Modern Electrical Switchboard Upgrade",
+                "An outdated fuse board replaced with a modern switchboard, featuring neatly arranged circuit breakers, clearly labelled circuits and improved electrical safety."
+            ],
+            [
+                "/images/living-room-lighting.jpg",
+                "Modern Living Room Lighting Installation",
+                "Professionally installed recessed LED downlights that provide balanced illumination, enhance the room's ambience and create a clean, modern ceiling finish."
+            ],
+            [
+                "/images/neat-cable-installation.jpg",
+                "Professional Electrical Wiring and Cable Management",
+                "Carefully routed and secured electrical cables with organised connections, ensuring a tidy installation that is easier to inspect and maintain."
+            ],
+            [
+                "/images/kitchen-power-points.jpg",
+                "Kitchen Power Point Installation",
+                "Additional power outlets professionally installed in convenient locations, providing reliable access to electricity for everyday kitchen appliances."
+            ],
+            [
+                "/images/home-ev-charger.jpg",
+                "Home Electric Vehicle Charger Installation",
+                "A dedicated EV charging unit professionally mounted in a residential garage, with neatly concealed wiring and a safe, convenient home charging setup."
+            ],
+            [
+                "/images/electrical-safety-inspection.jpg",
+                "Electrical Safety Inspection and Testing",
+                "A detailed inspection of the electrical distribution board, wiring and safety devices to identify potential issues and help ensure a safe electrical system."
+            ],
         ],
     },
 
@@ -178,37 +205,37 @@ export const site = {
             text: "We needed a complete switchboard upgrade and the team did a fantastic job. Everything was explained beforehand, the pricing was fair, and the work was completed neatly.",
             name: "Richard M.",
             job: "Switchboard upgrade",
-            image: "/images/crew-img.webp"
+            image: "/images/john.png"
         },
         {
             text: "Great experience from start to finish. Jordan was professional, friendly, and made sure everything was working perfectly before leaving. Highly recommended!",
             name: "Sarah W.",
             job: "Electrical installation",
-            image: "/images/electrician-man.webp"
+            image: "/images/khushi.jpg"
         },
         {
             text: "Had an electrical issue that needed attention quickly. They responded promptly, arrived on time, and sorted it out efficiently. Really appreciate the honest service.",
             name: "Michael T.",
             job: "Emergency electrical repair",
-            image: "/images/electrician-man-with-uniform.webp"
+            image: "/images/manav.jpg"
         },
         {
             text: "Very impressed with the quality of work. The electrician was knowledgeable, took care of every detail, and left the area clean and tidy. Excellent service!",
             name: "Emily R.",
             job: "Lighting installation",
-            image: "/images/male-electrician-uniform-working-switchboard-electricity.webp"
+            image: "/images/roi.jpg"
         },
         {
             text: "From booking to completion, everything was smooth. The quote was clear, there were no unexpected costs, and the team was genuinely helpful throughout.",
             name: "David K.",
             job: "Home electrical repairs",
-            image: "/images/one-electician-img.webp"
+            image: "/images/ronki.png"
         },
         {
             text: "Finally found an electrician I can rely on! They were punctual, professional, and took the time to explain what needed fixing. Will definitely use them again.",
             name: "Jessica L.",
             job: "Safety inspection",
-            image: "/images/skilled-electrician.webp"
+            image: "/images/krina.jpg"
         },
     ],
 

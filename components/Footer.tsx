@@ -56,7 +56,7 @@ export default function Footer() {
             </div>
 
             <div className="mx-auto mt-14 flex max-w-6xl flex-col gap-2 border-t border-white/10 py-6 text-xs text-white/50 sm:flex-row sm:justify-between">
-                <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
+                <p>© 2026 {site.name}. All rights reserved.</p>
                 <p>{site.demoNotice}</p>
             </div>
         </footer>

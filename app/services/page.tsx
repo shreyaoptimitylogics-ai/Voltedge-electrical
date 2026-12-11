@@ -24,7 +24,7 @@ export default function Services() {
                     <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/75">{hero.text}</p>
 
                     <div className="mt-8 flex flex-wrap gap-3">
-                        <BookButton className="rounded-full bg-orange-400 px-6 py-3 text-sm font-bold text-ink transition hover:bg-orange-300" />
+                        <BookButton className="rounded-full bg-orange-400 px-6 py-3 text-sm font-bold cursor-pointer text-ink transition hover:bg-orange-300" />
                         <a href={`tel:${site.phoneHref}`} className="rounded-full border border-white/30 px-6 py-3 text-sm font-bold transition hover:bg-white hover:text-ink">
                             Call {site.phone}
                         </a>
@@ -58,7 +58,7 @@ export default function Services() {
                             <p className="mt-3 max-w-xl leading-relaxed text-white/75">{site.guarantee}</p>
                         </div>
                     </div>
-                    <BookButton className="shrink-0 self-start rounded-full bg-white px-6 py-3 text-sm font-bold text-ink transition hover:bg-slate-200 md:self-center" />
+                    <BookButton className="shrink-0 self-start rounded-full cursor-pointer bg-white px-6 py-3 text-sm font-bold text-ink transition hover:bg-slate-200 md:self-center" />
                 </div>
             </section>
         </main>

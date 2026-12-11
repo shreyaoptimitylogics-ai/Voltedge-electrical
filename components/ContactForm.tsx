@@ -48,7 +48,7 @@ export default function ContactForm() {
                     <textarea id="c-msg" name="message" rows={5} required placeholder="Ask us anything…" className={`${field} resize-none`} />
                 </div>
 
-                <button type="submit" className="btn btn-ink flex w-full items-center justify-center rounded-xl py-4 text-base font-bold">
+                <button type="submit" className="btn btn-ink flex w-full items-center cursor-pointer justify-center rounded-xl py-4 text-base font-bold">
                     Send message
                 </button>
 

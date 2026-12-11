@@ -12,7 +12,7 @@ export const site = {
     subline: "Upfront quotes, clear timings and a safety check on every job.",
     phone: "(555) 010-0142",
     phoneHref: "5550100142",
-    email: "hello@example.com",
+    email: "electrical@example.com",
     address: "45 Sample Avenue, Springfield (fictional)",
     licence: "DEMO-0000",
     demoNotice: "Demo website, fictional business. Prices, reviews and images are illustrative.",
@@ -223,13 +223,13 @@ export const site = {
             text: "Very impressed with the quality of work. The electrician was knowledgeable, took care of every detail, and left the area clean and tidy. Excellent service!",
             name: "Emily R.",
             job: "Lighting installation",
-            image: "/images/roi.jpg"
+            image: "/images/ronki.png"
         },
         {
             text: "From booking to completion, everything was smooth. The quote was clear, there were no unexpected costs, and the team was genuinely helpful throughout.",
             name: "David K.",
             job: "Home electrical repairs",
-            image: "/images/ronki.png"
+            image: "/images/roi.jpg"
         },
         {
             text: "Finally found an electrician I can rely on! They were punctual, professional, and took the time to explain what needed fixing. Will definitely use them again.",

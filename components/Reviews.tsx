@@ -119,7 +119,7 @@ export default function Reviews() {
                                     type="button"
                                     onClick={() => pick(active - 1)}
                                     aria-label="Previous review"
-                                    className="grid h-11 w-11 place-items-center rounded-full border border-ink/20 text-ink transition hover:bg-ink hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+                                    className="grid h-11 w-11 place-items-center cursor-pointer rounded-full border border-ink/20 text-ink transition hover:bg-ink hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
                                 >
                                     <svg
                                         xmlns="http://www.w3.org/2000/svg"
@@ -142,7 +142,7 @@ export default function Reviews() {
                                     type="button"
                                     onClick={() => pick(active + 1)}
                                     aria-label="Next review"
-                                    className="grid h-11 w-11 place-items-center rounded-full bg-ink text-white transition hover:bg-ink/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+                                    className="grid h-11 w-11 place-items-center rounded-full cursor-pointer bg-ink text-white transition hover:bg-ink/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
                                 >
                                     <svg
                                         xmlns="http://www.w3.org/2000/svg"

@@ -52,7 +52,7 @@ export default function Hero() {
                         <p className="hero-in mt-6 max-w-xl text-base text-slate-100 sm:text-lg" style={{ animationDelay: "200ms" }}>{site.subline}</p>
 
                         <div className="hero-in mt-9 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "300ms" }}>
-                            <BookButton className="btn btn-yellow group !px-7 !py-3.5 text-sm sm:text-base">
+                            <BookButton className="btn btn-yellow cursor-pointer group !px-7 !py-3.5 text-sm sm:text-base">
                                 Book a visit
                                 <span aria-hidden="true" className="ml-2 inline-flex transition-transform group-hover:translate-x-1">
     <svg

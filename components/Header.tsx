@@ -80,7 +80,7 @@ export default function Header() {
 
                     <div className="flex items-center gap-2">
                         <button type="button" onClick={() => openBooking()}
-                                className="hidden items-center rounded-full border-2 border-ink px-5 py-2 text-sm font-bold text-ink transition hover:bg-ink hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink xl:inline-flex">
+                                className="hidden items-center rounded-full border-2 cursor-pointer border-ink px-5 py-2 text-sm font-bold text-ink transition hover:bg-ink hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink xl:inline-flex">
                             Book a visit
                         </button>
                         <a href={`tel:${site.phoneHref}`} className="btn btn-ink group hidden items-center gap-2 !px-5 !py-2.5 lg:inline-flex">

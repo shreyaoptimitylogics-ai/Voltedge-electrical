@@ -71,7 +71,7 @@ export default function About() {
                             <p className="head text-lg font-semibold text-slate-900">{about.cta.title}</p>
                             <p className="mt-1 max-w-md text-slate-600">{about.cta.text}</p>
                             <div className="mt-5 flex flex-wrap gap-3">
-                                <BookButton className="rounded-full bg-volt px-6 py-3 text-sm font-semibold text-slate-900 transition hover:bg-[#f0a06c]" />
+                                <BookButton className="rounded-full bg-volt px-6 py-3 text-sm font-semibold cursor-pointer text-slate-900 transition hover:bg-[#f0a06c]" />
                                 <a href={`tel:${site.phoneHref}`} className="rounded-full border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-900 transition hover:border-slate-900 hover:bg-slate-900 hover:text-white">
                                     Call {site.phone}
                                 </a>

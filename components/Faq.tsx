@@ -41,7 +41,7 @@ export default function Faq() {
                                         aria-expanded={isOpen}
                                         aria-controls={`faq-a-${i}`}
                                         onClick={() => setOpen(isOpen ? null : i)}
-                                        className="flex w-full items-center justify-between gap-6 py-5 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+                                        className="flex w-full items-center justify-between gap-6 py-5 text-left cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
                                     >
                                         <span className="text-base font-semibold text-ink sm:text-lg">{q}</span>
                                         <span aria-hidden="true" className={`grid h-8 w-8 shrink-0 place-items-center rounded-full border transition ${isOpen ? "rotate-45 border-orange-400 bg-orange-400 text-white" : "border-slate-300 text-ink"}`}>

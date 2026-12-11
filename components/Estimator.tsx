@@ -53,7 +53,7 @@ export default function Estimator() {
                             id="est-service"
                             value={i}
                             onChange={(e) => setI(Number(e.target.value))}
-                            className="w-full appearance-none rounded-xl border border-slate-200 bg-slate-50 px-4 py-4 pr-12 text-sm font-semibold text-ink outline-none transition hover:border-slate-300 focus:border-orange-400 focus:bg-white focus:ring-4 focus:ring-orange-100"
+                            className="w-full cursor-pointer appearance-none rounded-xl border border-slate-200 bg-slate-50 px-4 py-4 pr-12 text-sm font-semibold text-ink outline-none transition hover:border-slate-300 focus:border-orange-400 focus:bg-white focus:ring-4 focus:ring-orange-100"
                         >
                             {site.services.map((x, n) => (
                                 <option key={x.id} value={n}>{x.title}</option>
@@ -167,7 +167,7 @@ export default function Estimator() {
                         <button
                             type="button"
                             onClick={() => openBooking({ service: s.id })}
-                            className={`${cta} group`}
+                            className={`${cta} group cursor-pointer`}
                         >
                             Book a visit
                             <span

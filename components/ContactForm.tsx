@@ -5,8 +5,9 @@ import { useState } from "react";
 export default function ContactForm() {
     const [ref, setRef] = useState("");
 
+    // mobile par 16px, taaki iPhone input par zoom na kare
     const field =
-        "mt-2 block w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 hover:border-slate-300 focus:border-ink focus:bg-white focus:ring-4 focus:ring-volt/20";
+        "mt-2 block w-full min-w-0 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-base text-slate-900 outline-none transition placeholder:text-slate-400 hover:border-slate-300 focus:border-ink focus:bg-white focus:ring-4 focus:ring-volt/20 sm:text-sm";
     const label = "block text-sm font-semibold text-slate-700";
 
     return (
@@ -18,14 +19,14 @@ export default function ContactForm() {
                 e.currentTarget.reset();
             }}
         >
-            <div className="bg-ink px-6 py-7 text-white sm:px-8">
-                <h3 className="head text-2xl font-bold sm:text-3xl">Send us a message</h3>
+            <div className="bg-ink px-5 py-6 text-white sm:px-8 sm:py-7">
+                <h3 className="head text-xl font-bold sm:text-3xl">Send us a message</h3>
                 <p className="mt-2 max-w-md text-sm leading-6 text-white/70">
                     Got a question? We usually reply within one working day.
                 </p>
             </div>
 
-            <div className="space-y-5 p-6 sm:p-8">
+            <div className="space-y-5 p-5 sm:p-8">
                 <div className="grid gap-5 sm:grid-cols-2">
                     <div>
                         <label htmlFor="c-name" className={label}>

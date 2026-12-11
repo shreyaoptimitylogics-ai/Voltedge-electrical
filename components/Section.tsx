@@ -19,16 +19,16 @@ export default function Section({
     const current = styles[tone];
 
     return (
-        <section id={id} className={`px-4 py-20 sm:py-24 ${current.section}`}>
+        <section id={id} className={`px-4 py-14 sm:py-24 ${current.section}`}>
             <div className="mx-auto max-w-6xl">
-                <header className="mb-10 max-w-3xl sm:mb-12">
+                <header className="mb-8 max-w-3xl sm:mb-12">
                     {eyebrow && (
                         <p className={`flex items-center gap-3 text-sm font-semibold ${current.eyebrow}`}>
-                            <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-orange-400" />
+                            <span aria-hidden="true" className="h-2.5 w-2.5 shrink-0 rounded-full bg-orange-400" />
                             {eyebrow}
                         </p>
                     )}
-                    <h2 className="head mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">{title}</h2>
+                    <h2 className="head mt-4 text-3xl font-extrabold tracking-tight sm:text-5xl">{title}</h2>
                 </header>
 
                 <div className="min-w-0">{children}</div>

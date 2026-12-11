@@ -29,8 +29,8 @@ export default function Hours({ title = "Opening hours" }: { title?: string }) {
     const open = now && todayRow >= 0 ? isOpen(site.hours[todayRow][1], now) : null;
 
     return (
-        <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7">
-            <div className="flex items-center justify-between gap-3">
+        <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-4 sm:p-7">
+            <div className="flex flex-wrap items-center justify-between gap-3">
                 <h3 className="head text-lg font-extrabold text-ink">{title}</h3>
                 {open !== null && (
                     <span className={`inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs font-semibold ${open ? "bg-emerald-50 text-emerald-700" : "bg-slate-100 text-slate-600"}`}>
@@ -40,18 +40,18 @@ export default function Hours({ title = "Opening hours" }: { title?: string }) {
                 )}
             </div>
 
-            <table className="mt-4 w-full text-left text-sm">
+            <table className="mt-4 w-full text-left text-xs sm:text-sm">
                 <caption className="sr-only">{title}</caption>
                 <tbody>
                 {site.hours.map(([d, h], i) => {
                     const today = i === todayRow;
                     return (
                         <tr key={d} className={`border-b border-slate-100 last:border-0 ${today ? "bg-orange-50" : ""}`}>
-                            <th scope="row" className={`py-3 pl-3 font-medium ${today ? "text-ink" : "text-slate-600"}`}>
+                            <th scope="row" className={`py-3 pl-2 font-medium sm:pl-3 ${today ? "text-ink" : "text-slate-600"}`}>
                                 {d}
-                                {today && <span className="ml-2 rounded-full bg-orange-400 px-2 py-0.5 text-[10px] font-bold uppercase text-ink">Today</span>}
+                                {today && <span className="ml-2 inline-block rounded-full bg-orange-400 px-2 py-0.5 text-[10px] font-bold uppercase text-ink">Today</span>}
                             </th>
-                            <td className={`py-3 pr-3 text-right font-semibold ${h === "Closed" ? "text-slate-400" : "text-ink"}`}>{h}</td>
+                            <td className={`whitespace-nowrap py-3 pr-2 text-right font-semibold sm:pr-3 ${h === "Closed" ? "text-slate-400" : "text-ink"}`}>{h}</td>
                         </tr>
                     );
                 })}

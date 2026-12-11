@@ -6,7 +6,7 @@ export default function Footer() {
     const heading = "text-sm font-semibold uppercase tracking-wider text-white";
 
     return (
-        <footer className="bg-ink px-4 pt-16 text-slate-300">
+        <footer className="bg-ink px-4 pt-12 text-slate-300 sm:pt-16">
             <div className="mx-auto grid max-w-6xl gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
                 {/* Brand */}
                 <div>
@@ -45,17 +45,17 @@ export default function Footer() {
                 </div>
 
                 {/* Contact */}
-                <div>
+                <div className="min-w-0">
                     <p className={heading}>{f.contactTitle}</p>
                     <ul className="mt-4 space-y-2.5 text-sm">
                         <li><a href={`tel:${site.phoneHref}`} className="transition hover:text-white">{site.phone}</a></li>
-                        <li><a href={`mailto:${site.email}`} className="transition hover:text-white">{site.email}</a></li>
+                        <li><a href={`mailto:${site.email}`} className="break-all transition hover:text-white">{site.email}</a></li>
                         <li>{site.address}</li>
                     </ul>
                 </div>
             </div>
 
-            <div className="mx-auto mt-14 flex max-w-6xl flex-col gap-2 border-t border-white/10 py-6 text-xs text-white/50 sm:flex-row sm:justify-between">
+            <div className="mx-auto mt-10 flex max-w-6xl flex-col gap-2 border-t border-white/10 py-6 text-xs text-white/50 sm:mt-14 sm:flex-row sm:justify-between">
                 <p>© 2026 {site.name}. All rights reserved.</p>
                 <p>{site.demoNotice}</p>
             </div>

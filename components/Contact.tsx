@@ -10,18 +10,18 @@ export default function Contact() {
     ];
 
     return (
-        <section id="contact" className="bg-slate-50 px-4 py-20 sm:py-24">
-            <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
+        <section id="contact" className="bg-slate-50 px-4 py-14 sm:py-24">
+            <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
                 {/* Left: details */}
-                <div>
+                <div className="min-w-0">
                     <p className="flex items-center gap-3 text-sm font-semibold text-ink/80">
                         <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-orange-400" />
                         {c.eyebrow}
                     </p>
-                    <h2 className="head mt-4 text-4xl font-extrabold tracking-tight text-ink sm:text-5xl">{c.title}</h2>
-                    <p className="mt-4 max-w-md text-lg text-slate-600">{c.text}</p>
+                    <h2 className="head mt-4 text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">{c.title}</h2>
+                    <p className="mt-4 max-w-md text-base text-slate-600 sm:text-lg">{c.text}</p>
 
-                    <ul className="mt-10 space-y-5">
+                    <ul className="mt-8 space-y-5 sm:mt-10">
                         {rows.map((r) => (
                             <li key={r.label} className="flex items-start gap-4">
                                 <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white text-orange-500 shadow-sm ring-1 ring-slate-200">
@@ -29,19 +29,19 @@ export default function Contact() {
                                         <path d={r.icon} />
                                     </svg>
                                 </span>
-                                <span>
+                                <span className="min-w-0">
                                     <span className="block text-xs font-semibold uppercase tracking-wider text-slate-400">{r.label}</span>
                                     {r.href ? (
-                                        <a href={r.href} className="mt-0.5 block font-semibold text-ink hover:underline">{r.value}</a>
+                                        <a href={r.href} className="mt-0.5 block break-all text-sm font-semibold text-ink hover:underline sm:text-base">{r.value}</a>
                                     ) : (
-                                        <span className="mt-0.5 block font-semibold text-ink">{r.value}</span>
+                                        <span className="mt-0.5 block text-sm font-semibold text-ink sm:text-base">{r.value}</span>
                                     )}
                                 </span>
                             </li>
                         ))}
                     </ul>
 
-                    <div className="mt-10 rounded-2xl border border-slate-200 bg-white p-6">
+                    <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-5 sm:mt-10 sm:p-6">
                         <h3 className="head text-lg font-extrabold text-ink">{c.hoursTitle}</h3>
                         <table className="mt-3 w-full text-left text-sm">
                             <caption className="sr-only">{c.hoursTitle}</caption>
@@ -59,7 +59,7 @@ export default function Contact() {
                 </div>
 
                 {/* Right: form */}
-                <div className="text-slate-800"><ContactForm /></div>
+                <div className="min-w-0 text-slate-800"><ContactForm /></div>
             </div>
         </section>
     );
